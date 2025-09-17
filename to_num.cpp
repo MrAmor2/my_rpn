@@ -1,5 +1,5 @@
 #include <string>
-
+// переводим число из string в double
 double to_num(std::string str) {
 
     int res = 0, x = 1;

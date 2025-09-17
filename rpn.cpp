@@ -1,7 +1,7 @@
 #include <vector>
 
 #include "to_num.hpp"
-
+// считаем значение выражения в формате rpn
 double rpn(std::vector <std::string> str) {
 
     std::vector <double> res;

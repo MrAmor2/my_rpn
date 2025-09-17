@@ -3,7 +3,7 @@
 #include <string>
 
 #include "f.hpp"
-
+// реализуем алгоритм сортировочной станции
 std::vector <std::string> shunting_yard(std::string x) {
 
     std::string num = "0123456789", op = "+-/*()";
@@ -13,6 +13,7 @@ std::vector <std::string> shunting_yard(std::string x) {
     std::vector <std::string> res = {"2"};
 
     std::map <char, int> m;
+    
     m['-'] = 0;
     m['+'] = 0;
     m['*'] = 1;
